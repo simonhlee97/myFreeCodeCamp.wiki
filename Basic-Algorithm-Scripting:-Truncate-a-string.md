@@ -4,8 +4,9 @@ _Note that inserting the three dots to the end will add to the string length._
 
 _However, if the given maximum string length num is less than or equal to 3, then the addition of the three dots does not add to the string length in determining the truncated string._
 
-For this problem, you'll need to understand the str.slice() method.
+For this problem, you'll need to understand the **str.slice() method**.
 
-slice() extracts up to but not including endIndex. str.slice(1, 4) extracts the second character through the fourth character (characters indexed 1, 2, and 3).
+slice() extracts up to but not including endIndex (optional). str.slice(1, 4) extracts the second character through the fourth character (characters indexed 1, 2, and 3).
 
+Syntax: str.slice(beginIndex,[endIndex])
 As an example, str.slice(2, -1) extracts the third character through the second to last character in the string.
