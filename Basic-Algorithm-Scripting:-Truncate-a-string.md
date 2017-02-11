@@ -10,3 +10,16 @@ slice() extracts up to but not including endIndex (optional). str.slice(1, 4) ex
 
 Syntax: str.slice(beginIndex,[endIndex])
 As an example, str.slice(2, -1) extracts the third character through the second to last character in the string.
+
+Here's one way to solve:
+`function truncateString(str, num) {
+  // Clear out that junk in your trunk
+  if (str.length > num && num > 3) {
+    return str.slice(0, (num - 3)) + '...';
+  } else if (str.length > num && num <= 3) {
+    return str.slice(0, num) + '...';
+  } else {
+    return str;
+  }
+
+}`
