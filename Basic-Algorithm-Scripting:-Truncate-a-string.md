@@ -2,7 +2,7 @@ Objective: _Truncate a string (first argument) if it is longer than the given ma
 
 _Note that inserting the three dots to the end will add to the string length._
 
-_However, if the given maximum string length num is less than or equal to 3, then the addition of the three dots does not add to the string length in determining the truncated string._
+_However, if the given maximum string length num is less than or equal to 3, then **the addition of the three dots does not add to the string length in determining the truncated string**._ (I found this last part of the problem to be the most difficult to understand). 
 
 For this problem, you'll need to understand the **[str.slice() method](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/slice)**.
 
