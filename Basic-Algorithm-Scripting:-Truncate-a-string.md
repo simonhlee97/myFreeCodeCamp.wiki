@@ -37,21 +37,20 @@ Here's one way to solve:
 
 Here's another way:
 
-`function truncateString(str, num) {
+    function truncateString(str, num) {
 
-  if (str.length <= num) {
+    if (str.length <= num) {
 
     return str;
 
-  } else {
+    } else {
 
     return str.slice(0, num > 3 ? num - 3 : num) + '...';
 
-  }
+    }
 
-}
+    }
 
-the function first checks to see if the string's length is less than or equal to num. If yes, then just return the string.
-If not, then it will return a "sliced string", but will check to see if num is > 3.
+the function first checks to see if the string's length is less than or equal to num. If yes, then just return the string. If not, then it's gonna return a "sliced string", but will first check to see if num is > 3.
 
-If num is > 3, then (num - 3) will become the Ending Index. So str.slice(0,7) 
+If num is > 3, then (num - 3) will be the Ending Index. Otherwise, ending index will = num.
