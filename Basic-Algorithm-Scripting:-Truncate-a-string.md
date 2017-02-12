@@ -12,6 +12,7 @@ Syntax: str.slice(beginIndex,[endIndex])
 As an example, str.slice(2, -1) extracts the third character through the second to last character in the string.
 
 Here's one way to solve:
+
     `function truncateString(str, num) {`
 
      `// Clear out that junk in your trunk`
@@ -31,3 +32,26 @@ Here's one way to solve:
     `}`
 
     `}`
+
+-------
+
+Here's another way:
+
+`function truncateString(str, num) {`
+
+  `if (str.length <= num) {`
+
+    `return str;`
+
+  `} else {`
+
+    `return str.slice(0, num > 3 ? num - 3 : num) + '...';`
+
+  `}`
+
+`}`
+
+the function first checks to see if the string's length is less than or equal to num. If yes, then just return the string.
+If not, then it will return a "sliced string", but will check to see if num is > 3.
+
+If num is > 3, then (num - 3) will become the Ending Index. So str.slice(0,7) 
