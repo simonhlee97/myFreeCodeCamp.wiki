@@ -37,19 +37,19 @@ Here's one way to solve:
 
 Here's another way:
 
-`function truncateString(str, num) {`
+`function truncateString(str, num) {
 
-  `if (str.length <= num) {`
+  if (str.length <= num) {
 
-    `return str;`
+    return str;
 
-  `} else {`
+  } else {
 
-    `return str.slice(0, num > 3 ? num - 3 : num) + '...';`
+    return str.slice(0, num > 3 ? num - 3 : num) + '...';
 
-  `}`
+  }
 
-`}`
+}
 
 the function first checks to see if the string's length is less than or equal to num. If yes, then just return the string.
 If not, then it will return a "sliced string", but will check to see if num is > 3.
