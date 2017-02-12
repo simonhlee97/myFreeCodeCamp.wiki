@@ -45,7 +45,7 @@ Here's another way:
 
     } else {
 
-    return str.slice(0, num > 3 ? num - 3 : num) + '...';
+    return str.slice(0, **num > 3 ?** _num - 3_ : _num_) + '...';
 
     }
 
@@ -53,4 +53,4 @@ Here's another way:
 
 the function first checks to see if the string's length is less than or equal to num. If yes, then just return the string. If not, then it's gonna return a "sliced string", but will first check to see if num is > 3.
 
-If num is > 3, then (num - 3) will be the Ending Index. Otherwise, ending index will = num.
+If num is > 3, then (num - 3) will be the Ending Index. Otherwise, ending index will = num. (num>3?) is an example of a ternary operator. the colon separates 2 possible outcomes. If condition is true, the operator returns the value of expr1; otherwise, it returns the value of expr2.
