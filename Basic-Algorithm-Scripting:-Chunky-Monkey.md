@@ -34,5 +34,22 @@ Inside our loop, we push to temp using temp.push(arr[a]); if the remainder of a 
 Otherwise, we push to temp, push temp to the result variable and reset temp to an empty array.
 Next, if temp isn't an empty array, we push it to result.
 Finally, we return the value of result.
+***
+Intermediate Code Solution:
 
---- --- ---
+    function chunkArrayInGroups(arr, size) {
+    // Break it up.
+    var arr2 = [];
+    for (var i = 0; i < arr.length; i+=size) {
+	arr2.push(arr.slice(i , i+size));
+     }
+     return arr2;
+     }
+
+Code Explanation:
+
+First, we create an empty array arr2 where we will store our 'chunks'.
+The for loop starts at zero, increments by size each time through the loop, and stops when it reaches arr.length.
+Note that this for loop does not loop through arr. Instead, we are using the loop to generate numbers we can use as indices to slice the array in the right locations.
+Inside our loop, we create each chunk using arr.slice(i, i+size), and add this value to arr2 with arr2.push().
+Finally, we return the value of arr2.
