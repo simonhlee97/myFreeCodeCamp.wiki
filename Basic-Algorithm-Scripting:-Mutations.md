@@ -17,3 +17,6 @@ basic solution:
     }
     return true;
     }
+
+**`Intermediate solution`**
+https://freecodecamp.github.io/wiki/en/algorithm-mutations/
