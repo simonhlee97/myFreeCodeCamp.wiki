@@ -8,7 +8,8 @@ Basic Solution
 
     function slasher(arr, howMany) {
     // remove the head
-    arr.splice(0, howMany); //because of the 0, the function will remove howMany starting at index 0
+    arr.splice(0, howMany);
+    //because of the 0, the function will remove howMany starting at index 0
     // return the remaining or the tail
     return arr;
     }
