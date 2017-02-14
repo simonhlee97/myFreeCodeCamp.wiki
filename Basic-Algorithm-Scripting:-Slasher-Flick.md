@@ -13,4 +13,11 @@ Basic Solution
     return arr;
     }
 
+Code Explanation:
+
+This solution uses the splice() function.
+First argument, arr is the array to be modified.
+Second argument, howMany is the number of elements to be removed starting with arr[0].
+Modify the array with splice() and return it.
+
 [Intermediate and Advanced solutions](https://forum.freecodecamp.com/t/freecodecamp-algorithm-challenge-guide-slasher-flick/16047)
