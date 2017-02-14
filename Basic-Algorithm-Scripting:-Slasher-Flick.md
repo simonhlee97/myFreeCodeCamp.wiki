@@ -13,6 +13,4 @@ Basic Solution
     return arr;
     }
 
-[Slasher Flick solutions](https://forum.freecodecamp.com/t/freecodecamp-algorithm-challenge-guide-slasher-flick/16047)
-
-Advanced Solution
+[Intermediate and Advanced solutions](https://forum.freecodecamp.com/t/freecodecamp-algorithm-challenge-guide-slasher-flick/16047)
