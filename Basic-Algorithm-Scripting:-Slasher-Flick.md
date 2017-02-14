@@ -1,6 +1,8 @@
 Objective: Return the remaining elements of an array after chopping off n elements from the head.
 
 The head means the beginning of the array, or the zeroth index.
+_slasher([1, 2, 3], 2) should return [3]._
+_slasher([1, 2, 3], 0) should return [1, 2, 3]._
 
 Basic Solution
 
