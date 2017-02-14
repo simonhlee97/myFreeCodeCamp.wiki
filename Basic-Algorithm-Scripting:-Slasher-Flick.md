@@ -2,3 +2,15 @@ Objective: Return the remaining elements of an array after chopping off n elemen
 
 The head means the beginning of the array, or the zeroth index.
 
+Basic Solution
+
+    function slasher(arr, howMany) {
+    // remove the head
+    arr.splice(0, howMany);
+    // return the remaining or the tail
+    return arr;
+    }
+
+[Slasher Flick solutions](https://forum.freecodecamp.com/t/freecodecamp-algorithm-challenge-guide-slasher-flick/16047)
+
+Advanced Solution
